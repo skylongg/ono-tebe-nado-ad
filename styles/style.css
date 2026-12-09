@@ -4,56 +4,47 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 30px 0;
-  font-size: 18px;
-  line-height: 1.2;
+  padding: 91px 50px;
 }
 
 .header__links-list {
-  list-style: circle;
-}
-
-.header__links-list,
-.footer__menu-list {
   display: flex;
   gap: 30px;
+  list-style: circle;
 }
 
 .header__links-list-item_no-bullit {
   list-style: none;
 }
 
-.header__link,
-.footer__menu-link,
+.header__link_active,
+.footer__menu-link_active,
 .card-link {
   text-decoration: none;
 }
 
-.header__link_active,
-.footer__menu-link_active {
-  font-weight: bold;
-}
-
-.header__logo {
-  display: block;
-}
-
 .header__logo-image {
-  display: block;
-  width: 74px;
+  width: 140px;
+}
+
+.header__links-list,
+.address {
+  font-size: 18px;
+  line-height: 1.3;
 }
 
 .address {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  max-width: 240px;
   font-style: normal;
 }
 
 .header__address {
   align-items: flex-start;
   justify-self: end;
-  max-width: 220px;
+  max-width: 210px;
+  margin-right: 30px;
 }
 
 /* cover */
@@ -62,10 +53,10 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 60px;
-  min-height: 620px;
-  padding: 40px;
+  justify-content: flex-end;
+  gap: 96px;
+  min-height: 757px;
+  padding: 50px;
   background: url(../images/cover.jpg) center / cover no-repeat;
   color: #fff;
 }
@@ -73,7 +64,7 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.4);
+  background-color: rgba(0, 0, 0, 0.6);
 }
 
 .cover__title,
@@ -85,9 +76,9 @@
 }
 
 .cover__title {
-  font-size: 120px;
-  line-height: 1;
-  letter-spacing: 0.1em;
+  font-size: 100px;
+  line-height: 1.35;
+  letter-spacing: 0.3em;
   text-transform: uppercase;
 }
 
@@ -108,7 +99,7 @@
 }
 
 .letter-spacing-extended {
-  letter-spacing: 0.4em;
+  letter-spacing: 0.02em;
 }
 
 .no-letter-spacing {
@@ -121,20 +112,23 @@
   align-items: center;
 }
 
-.cover__description-text {
-  font-size: 24px;
+.cover__description-text,
+.bet-button {
+  font-size: 22px;
   line-height: 1.2;
-  word-spacing: 10px;
+  text-transform: uppercase;
+}
+
+.cover__description-text {
+  word-spacing: 15px;
 }
 
 .bet-button {
   margin: 0;
-  padding: 15px 50px;
-  border: 2px solid #fff;
+  padding: 11px 32px;
+  border: 1px solid #fff;
   background-color: transparent;
   color: inherit;
-  font-size: 18px;
-  line-height: 1.2;
   cursor: pointer;
 }
 
@@ -143,20 +137,30 @@
 .lots {
   display: flex;
   flex-direction: column;
-  gap: 50px;
-  padding: 100px 0;
+  padding: 180px 24px 0;
 }
 
 .lots__heading,
 .about__title {
-  font-size: 48px;
+  font-size: 40px;
   line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.lots__heading,
+.lots__look-more-link {
+  margin-left: 40px;
+}
+
+.lots__heading {
+  margin-bottom: 25px;
 }
 
 .lots__card-list {
   display: flex;
   flex-wrap: wrap;
   gap: 25px;
+  margin-bottom: 30px;
 }
 
 .lots__card-list,
@@ -166,8 +170,8 @@
 }
 
 .lots__card-list-item {
-  width: 350px;
-  min-height: 366px;
+  width: 334px;
+  min-height: 597px;
 }
 
 .card-link {
@@ -180,10 +184,10 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 40px;
   height: 100%;
-  padding: 30px;
+  padding: 48px 40px 45px;
   background-size: cover;
   background-position: center;
 }
@@ -201,17 +205,20 @@
 }
 
 .card__title {
-  font-size: 24px;
+  font-size: 22px;
+  line-height: 1.18;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.card__text,
+.about__text {
+  font-size: 20px;
   line-height: 1.2;
 }
 
-.card__text {
-  font-size: 16px;
-  line-height: 1.4;
-}
-
 .lots__look-more-link {
-  align-self: center;
+  align-self: flex-start;
   font-size: 20px;
   line-height: 1.2;
 }
@@ -220,38 +227,39 @@
 
 .about {
   display: grid;
-  grid-template-columns: 350px 1fr;
+  grid-template-columns: 334px 1fr;
   gap: 25px;
-  align-items: center;
-  padding-bottom: 100px;
+  padding: 152px 27px 0 24px;
 }
 
 .about__column {
   display: flex;
   flex-direction: column;
-  gap: 30px;
 }
 
 .about__logo {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 350px;
-  height: 350px;
+  align-self: center;
+  width: 240px;
+  height: 240px;
   border-radius: 50%;
   background-color: #000;
 }
 
 .about__logo-image {
-  width: 148px;
+  width: 142px;
+}
+
+.about__title {
+  margin: 100px 0;
 }
 
 .about__text {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  font-size: 18px;
-  line-height: 1.5;
+  gap: 24px;
 }
 
 /* footer */
@@ -259,15 +267,19 @@
 .footer {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  padding: 40px 0;
+  align-items: start;
+  padding: 180px 50px 80px;
+}
+
+.footer__menu-list {
   font-size: 18px;
-  line-height: 1.2;
+  line-height: 1.17;
+  text-align: center;
 }
 
 .footer__social-list {
   display: flex;
-  gap: 15px;
+  gap: 48px;
   justify-self: end;
 }
 
